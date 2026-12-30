@@ -1,51 +1,39 @@
-<h1 align="center">Hi, I'm Michael Son Nguyen</h1>
-<h2 align="center">I want to become an expert AI Engineer</h3>
-<br/>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Michael Son Nguyen, Senior AI Engineer. LLM systems, multi-agent workflows and RAG, built on deep learning and computer vision." />
+</p>
 
-## 🙋‍♂️ About Me
+<p align="center">
+  <a href="https://minhson-portfolio.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nms1411"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:minhson5921@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://www.facebook.com/nguyenson1411"><b>Facebook</b></a>
+</p>
 
-  <img align="right" alt="GIF" src="https://media.giphy.com/media/836HiJc7pgzy8iNXCn/giphy.gif" />
+I'm a Senior AI Engineer in Vietnam with over 5 years of experience taking AI from research to production. I focus on **LLM applications and multi-agent systems**: retrieval, orchestration, and the APIs that put them in front of real users.
 
-- 💻 **I'm AI & Data Engineer <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px" height="25px">**
-- 👀 **As a Data Engineer, my focus is on crafting efficient data solutions** 
-- **I specialize in designing scalable data pipelines, working with big data technologies, and optimizing databases**
-- **Always eager to learn, I stay updated on the latest trends in data engineering**
-- ✌ **This is my website:** [In this Link](https://minhson1411.github.io/portfolio)
+Before LLMs, I worked in **machine learning, deep learning and computer vision**, training models for detection, OCR and visual search and optimizing them for deployment.
 
-<br>
-<h2 align="center">🔥 GitHub Stats 🔥</h2>
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-<br>
-<div align=center>
-  <a href="#" title="MinhSon">
-    <img width="315" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minhson1411&hide=c%23,powershell,Mathematica,Ruby,Objective-C,Objective-C%2b%2b,Cuda&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&langs_count=8&layout=compact&border_color=61dafb&hide_border=true" />
-  </a>
-  <a href="#" title="MinhSon">
-    <img align="right" width="434" src="https://github-readme-stats.vercel.app/api?username=minhson1411&show_icons=true&theme=react&border_color=61dafb&hide_border=true" />
-  </a>
-</div>
+## Selected work
 
+| Project | What it does | Result | Built with |
+| :-- | :-- | :-- | :-- |
+| **Enterprise RAG platform** | Answers questions over PDF, Word, Excel and PowerPoint files, with a master agent routing to five specialized agents | 2,000+ users, ~92% query accuracy | LangGraph, LangChain, FastAPI, Azure Cosmos DB |
+| **Recruitment matching** | Extracts candidate data and matches it to job requirements by meaning | 30% efficiency gain | Gemini, FastAPI, PostgreSQL |
+| **Golf scorecard recognition** | Reads and scores scorecards from photos | 4,000+ active users | YOLOv7, PyTorch, AWS |
+| **Palm line search** | Finds similar hands by image | 0.04 s per request | ResNet101, triplet loss, Faiss |
 
-<h2 align="center">👽 Where to find me 👽</h2>
-<br>
-<!-- https://icons8.com -->
-<div align="center">
-  
-  <a href="https://www.facebook.com/nguyenson1411" target="blank">
-    <img src="https://img.icons8.com/bubbles/100/000000/facebook-new.png" alt=" minhson-facebook" />
-  </a>
-  
-  <a href="https://www.linkedin.com/in/nms1411" target="blank">
-    <img src="https://img.icons8.com/bubbles/100/000000/linkedin.png" alt="minhson-linkedin" />
-  </a>
-  
-  <a href="mailto:minhson5921@gmail.com" target="top">
-    <img src="https://img.icons8.com/bubbles/100/000000/apple-mail.png" alt="minhson-email" />
-  </a>
-</div>
+**Publication:** [One-stage Robotic Grasp Detection](https://drive.google.com/file/d/1MUMNBPvSr69QhekBXYdfEw6rRptVOYIF/view?usp=sharing), IEEE KSE 2023 (co-author)
 
-<br>
+## Tech stack
 
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,postgres,mongodb,kafka,docker,kubernetes,aws,azure" alt="Python, PyTorch, TensorFlow, scikit-learn, FastAPI, PostgreSQL, MongoDB, Kafka, Docker, Kubernetes, AWS, Azure" />
+</p>
 
-
-
+| Area | Tools |
+| :-- | :-- |
+| **LLMs and agents** | LangGraph, LangChain, RAG, GPT-4, Gemini |
+| **Vector search** | Azure Cosmos DB, Milvus, Faiss |
+| **Deep learning and vision** | PyTorch, TensorFlow, YOLO, PaddleOCR, MMOCR, TensorRT |
+| **Backend and data** | FastAPI, PostgreSQL, Kafka, Airflow, Spark |
+| **Cloud** | AWS, Azure, Docker, Kubernetes |

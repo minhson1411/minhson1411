@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+<title id="t">Michael Son Nguyen, Senior AI Engineer</title>
+<desc id="d">A master agent routing requests to RAG, SQL, Summary, Analysis and Web Search agents.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.p{animation:r 5s linear infinite;stroke-dasharray:14 400;stroke-dashoffset:14;opacity:0}
+@keyframes r{0%{stroke-dashoffset:14;opacity:1}28%{stroke-dashoffset:-260;opacity:1}30%,100%{stroke-dashoffset:-260;opacity:0}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}
+</style>
+<rect x="1" y="1" width="1198" height="398" rx="18" fill="#0f1a30" stroke="#263653" stroke-width="2"/>
+<text x="64" y="162" font-size="58" font-weight="700" fill="#f3f6fc">Michael Son Nguyen</text>
+<text x="66" y="214" font-size="32" font-weight="500" fill="#f2b766">Senior AI Engineer</text>
+<text x="66" y="272" font-size="24" fill="#a9b7d0">LLM systems, multi-agent workflows and RAG,</text>
+<text x="66" y="304" font-size="24" fill="#a9b7d0">built on deep learning and computer vision.</text>
+<path d="M840 200C920 200 910 64 985 64" fill="none" stroke="#34486d" stroke-width="2"/>
+<path class="p" d="M840 200C920 200 910 64 985 64" fill="none" stroke="#f2b766" stroke-width="4" stroke-linecap="round" style="animation-delay:0s"/>
+<path d="M840 200C920 200 910 132 985 132" fill="none" stroke="#34486d" stroke-width="2"/>
+<path class="p" d="M840 200C920 200 910 132 985 132" fill="none" stroke="#f2b766" stroke-width="4" stroke-linecap="round" style="animation-delay:1s"/>
+<path d="M840 200H985" fill="none" stroke="#34486d" stroke-width="2"/>
+<path class="p" d="M840 200H985" fill="none" stroke="#f2b766" stroke-width="4" stroke-linecap="round" style="animation-delay:2s"/>
+<path d="M840 200C920 200 910 268 985 268" fill="none" stroke="#34486d" stroke-width="2"/>
+<path class="p" d="M840 200C920 200 910 268 985 268" fill="none" stroke="#f2b766" stroke-width="4" stroke-linecap="round" style="animation-delay:3s"/>
+<path d="M840 200C920 200 910 336 985 336" fill="none" stroke="#34486d" stroke-width="2"/>
+<path class="p" d="M840 200C920 200 910 336 985 336" fill="none" stroke="#f2b766" stroke-width="4" stroke-linecap="round" style="animation-delay:4s"/>
+<rect x="690" y="164" width="150" height="72" rx="12" fill="#f2b766"/><text x="765" y="208" text-anchor="middle" font-size="21" font-weight="600" fill="#0f1a30" class="m">Master</text>
+<rect x="985" y="40" width="160" height="48" rx="10" fill="#182643" stroke="#3d5480" stroke-width="2"/><text x="1065" y="71" text-anchor="middle" font-size="20" fill="#dbe4f5" class="m">RAG</text>
+<rect x="985" y="108" width="160" height="48" rx="10" fill="#182643" stroke="#3d5480" stroke-width="2"/><text x="1065" y="139" text-anchor="middle" font-size="20" fill="#dbe4f5" class="m">SQL</text>
+<rect x="985" y="176" width="160" height="48" rx="10" fill="#182643" stroke="#3d5480" stroke-width="2"/><text x="1065" y="207" text-anchor="middle" font-size="20" fill="#dbe4f5" class="m">Summary</text>
+<rect x="985" y="244" width="160" height="48" rx="10" fill="#182643" stroke="#3d5480" stroke-width="2"/><text x="1065" y="275" text-anchor="middle" font-size="20" fill="#dbe4f5" class="m">Analysis</text>
+<rect x="985" y="312" width="160" height="48" rx="10" fill="#182643" stroke="#3d5480" stroke-width="2"/><text x="1065" y="343" text-anchor="middle" font-size="20" fill="#dbe4f5" class="m">Web Search</text>
+</svg>
